@@ -1,0 +1,11 @@
+{
+    "manifest_version": 3,
+    "name": "Leads Tracker",
+    "version": "1.1",
+    "description": "Save and manage your leads directly from the Chrome toolbar.",
+    "action": {
+      "default_popup": "index.html",
+      "default_icon": "leads-app-icon.png"
+    },
+    "permissions": ["tabs"]
+  }
